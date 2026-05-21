@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="docker-compose.dcproj">
+    <Build />
+  </Project>
+  <Project Path="TradingMessageConsumer/TradingMessageConsumer.csproj" Id="822b3897-cca1-4364-9de2-f2a3b8627a35" />
+  <Project Path="TradingPlatform/TradingPlatform.csproj" />
+  <Project Path="TradingPlatformTests/TradingPlatformTests.csproj" Id="ef9106b5-60d8-4306-9cc1-6e949462102b" />
+</Solution>

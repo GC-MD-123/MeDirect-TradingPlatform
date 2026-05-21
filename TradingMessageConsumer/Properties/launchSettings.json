@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "TradingMessageConsumer": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
